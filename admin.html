@@ -1,1 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Fantasy - Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<header class="header">
+  <h1>DARK FANTASY</h1>
+  <p>Yönetim Paneli</p>
+  <button id="logoutButton">Çıkış Yap</button>
+</header>
+
+<main class="admin-box">
+  <h2>Yeni İçerik Ekle</h2>
+
+  <input id="title" placeholder="İçerik başlığı">
+
+  <select id="category">
+    <option>Hikâyeler</option>
+    <option>Yaratıklar</option>
+    <option>Büyüler</option>
+    <option>Evrenler</option>
+    <option>Efsaneler</option>
+  </select>
+
+  <textarea id="description"
+    placeholder="İçeriğin açıklamasını yaz..."></textarea>
+
+  <button id="addContent">İçerik Ekle</button>
+  <p id="message"></p>
+</main>
+
+<section class="admin-box">
+  <h2>Medya ve Hikâye Ekle</h2>
+
+  <input id="mediaTitle" placeholder="Başlık">
+
+  <select id="mediaType">
+    <option value="image">Resim</option>
+    <option value="story">Hikâye</option>
+    <option value="animation">Animasyon / GIF</option>
+    <option value="video">Video</option>
+  </select>
+
+  <textarea id="mediaDescription"
+    placeholder="Açıklama veya hikâye metni"></textarea>
+
+  <input id="mediaFile" type="file"
+    accept="image/*,video/*">
+
+  <button id="uploadMedia">Yükle</button>
+
+  <p id="mediaMessage"></p>
+</section>
+<button id="uploadMedia">Yükle</button>
+<p id="mediaMessage"></p>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
